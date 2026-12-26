@@ -1,0 +1,80 @@
+﻿[
+  {
+    "name": "gym-management-system1",
+    "language": "TypeScript",
+    "pushed_at": "2026-12-26T06:09:12Z",
+    "description": null
+  },
+  {
+    "name": "cuh-hostel-management-system",
+    "language": "JavaScript",
+    "pushed_at": "2026-12-12T09:05:01Z",
+    "description": null
+  },
+  {
+    "name": "arshiyan2209",
+    "language": "HTML",
+    "pushed_at": "2026-12-05T07:47:41Z",
+    "description": "My professional developer profile and portfolio."
+  },
+  {
+    "name": "binance-futures-trading-bot",
+    "language": "Python",
+    "pushed_at": "2026-08-03T11:30:43Z",
+    "description": "A Python-based Binance Futures Testnet trading bot that supports MARKET and LIMIT orders through a command-line interface. Features include input validation, logging, exception handling, and secure API key management using environment variables."
+  },
+  {
+    "name": "Farewell-verification-site",
+    "language": "JavaScript",
+    "pushed_at": "2026-04-27T06:51:32Z",
+    "description": null
+  },
+  {
+    "name": "awd-lab-assignment",
+    "language": null,
+    "pushed_at": "2026-02-04T09:51:23Z",
+    "description": null
+  },
+  {
+    "name": "AWD-practice",
+    "language": null,
+    "pushed_at": "2026-02-04T09:20:00Z",
+    "description": null
+  },
+  {
+    "name": "skill-roi-planner",
+    "language": "TypeScript",
+    "pushed_at": "2025-11-15T09:59:22Z",
+    "description": null
+  },
+  {
+    "name": "Learning-Budget-Optimizer",
+    "language": null,
+    "pushed_at": "2025-11-15T09:45:58Z",
+    "description": null
+  },
+  {
+    "name": "Task-04",
+    "language": "HTML",
+    "pushed_at": "2025-07-22T10:33:56Z",
+    "description": "To-Do List Application"
+  },
+  {
+    "name": "Task-1",
+    "language": null,
+    "pushed_at": "2025-07-22T10:32:02Z",
+    "description": "Simple Webpage"
+  },
+  {
+    "name": "Task-03",
+    "language": "HTML",
+    "pushed_at": "2025-07-22T10:31:18Z",
+    "description": "JavaScript Event Handling"
+  },
+  {
+    "name": "Task-01",
+    "language": "HTML",
+    "pushed_at": "2025-07-22T10:28:27Z",
+    "description": "Simple Webpage"
+  }
+]
